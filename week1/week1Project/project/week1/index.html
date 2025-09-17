@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar with Mobile Menu Toggle -->
+    <nav>
+        <button id="menu-toggle">☰</button>
+        <div id="nav-links">
+            <a href="#about">About Me</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contacts">Contacts</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to My Portfolio</h1>
+        <p>I’m Vaishnavi, a passionate developer exploring web technologies.</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <img src="myimage.jpg" alt="My Photo">
+        <div>
+            <h1>About Me</h1>
+            <p>Hello! My name is Vaishnavi.<br>I am a very curious person who loves to explore new things.</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <p>I am constantly developing my skills to grow personally and professionally.</p>
+        <div class="skills-list">
+            <div class="skill-item">
+                <h3>Front End Development</h3>
+                <p>Building interactive web pages using HTML, CSS, and JavaScript.</p>
+            </div>
+            <div class="skill-item">
+                <h3>C Programming</h3>
+                <p>Writing efficient and structured code for system-level programming and algorithms.</p>
+            </div>
+            <div class="skill-item">
+                <h3>Java</h3>
+                <p>Developing object-oriented applications, focusing on cross-platform solutions and large-scale apps.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects-list">
+            <div class="project-item">
+                <h3>Google Lens Clone</h3>
+                <p>A web app that allows image-based search functionality.</p>
+            </div>
+            <div class="project-item">
+                <h3>Online Food Delivery System</h3>
+                <p>A system to order food online from restaurants with order tracking.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contacts">
+        <h2>Contact Me</h2>
+        <form action="#" method="post">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            <div id="char-count">Characters: 0</div><br>
+
+            <input type="submit" value="Send">
+        </form>
+    </section>
+
+    <!-- Footer with Current Year -->
+    <footer>
+        <p>&copy; <span id="year"></span> Vaishnavi</p>
+    </footer>
+
+    <!-- Link to External JS File -->
+    <script src="script.js"></script>
+</body>
+
+</html>
